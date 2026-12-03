@@ -24,6 +24,8 @@
   "tablaMedidas": "/img/p/bk/tabla-069.jpg",
   "heroPilas": [
    [
+    "/img/p/bk2/ia-pastorcitos-juntos.jpg",
+    "/img/p/bk2/ia-pastorcita.jpg",
     "/img/p/bk2/elsa-013.jpg",
     "/img/p/bk2/rocio-045.jpg",
     "/img/p/bk2/lidia-125.jpg",
@@ -34,6 +36,7 @@
     "/img/p/bk2/rocio-049.jpg"
    ],
    [
+    "/img/p/bk2/ia-pastorcito.jpg",
     "/img/p/bk2/diana-054.jpg",
     "/img/p/bk2/marcos-130.jpg",
     "/img/p/bk2/ia-andrea-jesusito-cuadritos.jpg",
@@ -6028,6 +6031,75 @@
    ],
    "quien": "bebe",
    "orden": 134
+  },
+  {
+   "coleccion": "invierno",
+   "linea": "pastorcitos",
+   "destacado": true,
+   "activo": true,
+   "ocasion": [
+    "Diario"
+   ],
+   "id": "pastorcita",
+   "nombre": "Traje de pastorcita",
+   "tipo": "Vestido",
+   "tallaje": "vestidos",
+   "tallas": [
+    "12 meses",
+    "18 meses",
+    "24 meses",
+    "3 años",
+    "4 años",
+    "5 años",
+    "6 años"
+   ],
+   "colores": [
+    "Burdeos con rosa"
+   ],
+   "quien": "nina",
+   "orden": 1,
+   "fotos": [
+    "/img/p/bk2/ia-pastorcita.jpg",
+    "/img/p/bk2/ia-pastorcitos-juntos.jpg",
+    "/img/p/bk2/pastorcitos-002.jpg",
+    "/img/p/bk2/pastorcitos-003.jpg",
+    "/img/p/bk2/pastorcitos-001.jpg"
+   ],
+   "descripcion": "Traje de pastorcita para Navidad: chaleco de borreguito, falda rosa de florecitas con delantal de puntilla, lazo de cuadritos y cofia a juego."
+  },
+  {
+   "coleccion": "invierno",
+   "linea": "pastorcitos",
+   "destacado": true,
+   "activo": true,
+   "ocasion": [
+    "Diario"
+   ],
+   "id": "pastorcito",
+   "nombre": "Traje de pastorcito",
+   "tipo": "Conjunto niño",
+   "tallaje": "nino",
+   "tallas": [
+    "12 meses",
+    "18 meses",
+    "24 meses",
+    "3 años",
+    "4 años",
+    "5 años",
+    "6 años"
+   ],
+   "colores": [
+    "Burdeos"
+   ],
+   "quien": "nino",
+   "orden": 2,
+   "fotos": [
+    "/img/p/bk2/ia-pastorcito.jpg",
+    "/img/p/bk2/ia-pastorcitos-juntos.jpg",
+    "/img/p/bk2/pastorcitos-004.jpg",
+    "/img/p/bk2/pastorcitos-001.jpg"
+   ],
+   "descripcion": "Traje de pastorcito para Navidad: chaleco de borreguito con lazo de terciopelo y pantalón corto de cuadritos."
   }
  ],
  "ocasiones": [
@@ -6846,6 +6918,21 @@
    "desc": "",
    "ninos": false,
    "orden": 49
+  },
+  {
+   "id": "pastorcitos",
+   "nombre": "Pastorcitos",
+   "categoria": "invierno",
+   "desc": "Trajes de pastorcita y pastorcito para Navidad.",
+   "orden": 19,
+   "ninos": true,
+   "sueltos": true,
+   "fotos": [
+    "/img/p/bk2/ia-pastorcitos-juntos.jpg",
+    "/img/p/bk2/ia-pastorcita.jpg",
+    "/img/p/bk2/ia-pastorcito.jpg",
+    "/img/p/bk2/pastorcitos-001.jpg"
+   ]
   }
  ],
  "grupos": [
