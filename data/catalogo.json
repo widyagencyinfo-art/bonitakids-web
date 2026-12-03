@@ -6045,13 +6045,20 @@
    "tipo": "Vestido",
    "tallaje": "vestidos",
    "tallas": [
+    "3 meses",
+    "6 meses",
+    "9 meses",
     "12 meses",
     "18 meses",
     "24 meses",
     "3 años",
     "4 años",
     "5 años",
-    "6 años"
+    "6 años",
+    "7 años",
+    "8 años",
+    "9 años",
+    "10 años"
    ],
    "colores": [
     "Burdeos con rosa"
@@ -6080,13 +6087,18 @@
    "tipo": "Conjunto niño",
    "tallaje": "nino",
    "tallas": [
+    "3 meses",
+    "6 meses",
+    "9 meses",
     "12 meses",
     "18 meses",
     "24 meses",
     "3 años",
     "4 años",
     "5 años",
-    "6 años"
+    "6 años",
+    "7 años",
+    "8 años"
    ],
    "colores": [
     "Burdeos"
